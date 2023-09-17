@@ -1,5 +1,5 @@
 *The website is translated into Arabic and English.
-You can add a hashtag tweet and add more than one photo, with a maximum of four.
+You can add content,hashtag tweet and add more than one photo, with a maximum of four.
 when create tweet : 
 You can create a like, a retweet, and a replay I will use AJAX.
 When you click on the retweet, a module with a retweet or a quote will open for you. and replay open modal to can make replay.
